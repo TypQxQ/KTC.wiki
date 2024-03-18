@@ -1,5 +1,3 @@
-# KTC - Command Reference
-
   | Command | Description | 
   | ------- | ----------- |
   | `KTC_TOOLCHANGER_ENGAGE` | Engage or lock the tool.
